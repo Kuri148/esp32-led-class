@@ -1,0 +1,152 @@
+{
+  "0c6411e446e49cb7dd76cbbe0c682470f62d02ff.png": {
+    "title": "devkit_v1_power_and_gpio2_leds.png",
+    "description": "devkit_v1_power_and_gpio2_leds.png",
+    "tags": []
+  },
+  "e61ade079fd1b13f2c72b97dc260206f76258870.jpg": {
+    "title": "ESP32-DOIT-DEV-KIT-v1-pinout-mischianti.jpg",
+    "description": "ESP32-DOIT-DEV-KIT-v1-pinout-mischianti.jpg",
+    "tags": []
+  },
+  "19822071677f444ee7ff364d4c45865b23cf3bae.jpg": {
+    "title": "esp32-family-explained-1024x683.jpg",
+    "description": "esp32-family-explained-1024x683.jpg",
+    "tags": []
+  },
+  "1d6f841eb31f1b7b24c04dfda60e3fd45e2abd4c.jpg": {
+    "title": "ESP32Variants_FromS1-S3.jpg",
+    "description": "ESP32Variants_FromS1-S3.jpg",
+    "tags": []
+  },
+  "189fb38a36c22913c8a9756ca23092ea4214e13b.png": {
+    "title": "esp32_30pin_anatomy.png",
+    "description": "esp32_30pin_anatomy.png",
+    "tags": []
+  },
+  "e27b9567c345fcdbed76edd0f80f237ada880944.png": {
+    "title": "esp32_30pin_pinout.png",
+    "description": "esp32_30pin_pinout.png",
+    "tags": []
+  },
+  "34467a932bc2d5b8814eb00ff8541ed0a6fdbf77.png": {
+    "title": "esp32_38pin_anatomy.png",
+    "description": "esp32_38pin_anatomy.png",
+    "tags": []
+  },
+  "56447e728ecf61c221f1aab03ce4942ba0556f2d.png": {
+    "title": "esp32_38pin_pinout.png",
+    "description": "esp32_38pin_pinout.png",
+    "tags": []
+  },
+  "571e618ed89e8e3b4a3ea0146c81a4cb5f99e735.png": {
+    "title": "esp32_boards.png",
+    "description": "esp32_boards.png",
+    "tags": []
+  },
+  "a23363dbd576183d82d6a736fc01b873334e6a69.png": {
+    "title": "tile_01.png",
+    "description": "tile_01.png",
+    "tags": []
+  },
+  "fd1265ae743b4be4214931bd8dc3eadc84e7e566.png": {
+    "title": "tile_02.png",
+    "description": "tile_02.png",
+    "tags": []
+  },
+  "d3eff1d91d5dc1d63507772c690927109d6642a7.png": {
+    "title": "tile_03.png",
+    "description": "tile_03.png",
+    "tags": []
+  },
+  "d146d126041146b505db2f719efdb24e98661156.png": {
+    "title": "tile_04.png",
+    "description": "tile_04.png",
+    "tags": []
+  },
+  "0a105f89d01830c06461b8ceebffced1e937273a.png": {
+    "title": "tile_05.png",
+    "description": "tile_05.png",
+    "tags": []
+  },
+  "2fb6e4d33822aab3c7e64530d47f9ee16f6a1fd9.png": {
+    "title": "tile_06.png",
+    "description": "tile_06.png",
+    "tags": []
+  },
+  "cccc852b0ba3615b0b35971d721afe7f49c3c328.png": {
+    "title": "tile_07.png",
+    "description": "tile_07.png",
+    "tags": []
+  },
+  "2af09aa7b9161dddc79b06c46b3afba8b4dd37ef.png": {
+    "title": "tile_08.png",
+    "description": "tile_08.png",
+    "tags": []
+  },
+  "627d8ac03d1bf8ef8f44b91c86dc423a13e31990.png": {
+    "title": "tile_09.png",
+    "description": "tile_09.png",
+    "tags": []
+  },
+  "9c7ec45444ae70133e52d52048ce033db857662d.png": {
+    "title": "tile_10.png",
+    "description": "tile_10.png",
+    "tags": []
+  },
+  "5d93fa64d4d14acbe16b45edd8a0862f7f8df678.png": {
+    "title": "tile_11.png",
+    "description": "tile_11.png",
+    "tags": []
+  },
+  "1e9785cdddcb23748bd94300f71a6f7f64ac9206.png": {
+    "title": "tile_p00.png",
+    "description": "tile_p00.png",
+    "tags": []
+  },
+  "4a00eef4b56b4be4a594735d8f72b3ab8be92570.png": {
+    "title": "tile_p01.png",
+    "description": "tile_p01.png",
+    "tags": []
+  },
+  "66ded85bc743cac6bc32d8f3b85f0d0f2db12c44.png": {
+    "title": "tile_p02.png",
+    "description": "tile_p02.png",
+    "tags": []
+  },
+  "b0c4e0df8bdfd04bb2aab82c41b26df1dfebf924.png": {
+    "title": "tile_p03.png",
+    "description": "tile_p03.png",
+    "tags": []
+  },
+  "b9ea2a8d96e94ff62effbf5f53125a64b2d9a5fa.png": {
+    "title": "tile_p04.png",
+    "description": "tile_p04.png",
+    "tags": []
+  },
+  "ff201ae99c70b4e87467be07c58b2be61d7f6ca1.png": {
+    "title": "tile_p05.png",
+    "description": "tile_p05.png",
+    "tags": []
+  },
+  "be58a6a618e222301f1e0ae9fecf41d7f4a48dbe.png": {
+    "title": "tile_p06.png",
+    "description": "tile_p06.png",
+    "tags": []
+  },
+  "43604c0aa8791a7b2580ec78243c5c65e4b293ae.png": {
+    "title": "tile_p07.png",
+    "description": "tile_p07.png",
+    "tags": []
+  },
+  "46374d332d2de288a51de3f63b32db7a490e95f7.png": {
+    "title": "tile_p08.png",
+    "description": "tile_p08.png",
+    "tags": []
+  },
+  "9436ddcb6a80b782e65664ca0a341e297968af1d.png": {
+    "title": "tile_p09.png",
+    "description": "tile_p09.png",
+    "tags": []
+  }
+}
